@@ -9,7 +9,7 @@ const portfolioData = {
     experienceYears: "3 Years+",
     completedProjects: "5+",
     happyClients: "5+",
-    resumeUrl: "#", // Add link to resume
+    resumeUrl: "assets/Sazzad habib_cv.pdf", // আপলোড করা সিভির পাথ অথবা গুগল ড্রাইভের শেয়ার লিঙ্ক বসান (e.g. assets/cv.pdf or https://drive.google.com/...)
     profileImage: "assets/profile.jpg"
   },
   socialLinks: {
@@ -51,7 +51,7 @@ const portfolioData = {
       title: "Note App",
       category: "Android",
       description: "A fully customizable note app with firebase integration .",
-      tech: ["Java", "Firebase", "Stripe API"],
+      tech: ["Java", "Firebase", "Stripe API","SQLite"],
       features: [" List Note", "Search Note", "Store video", "Store notes with image and sound"],
       image: "assets/Note.png",
       github: "#",
@@ -70,6 +70,31 @@ const portfolioData = {
       github: "#",
       live: "#",
       apk: "https://drive.google.com/drive/folders/1Mnc37oNJtMzgneUKq3FG_Zt1y6fhdyIu"
+    },
+
+    {
+      id: 3,
+      title: "HabitFlow",
+      category: "Android",
+      description: "A fully customizable habit tracking app.",
+      tech: ["Java", "XML","Notifation API","Custome Progress Tree","Custome Progress Bar"],
+      features: ["Track Habits", "Display Progress"],
+      image: "assets/HabitFlow.jpeg",
+      github: "#",
+      live: "#",
+      apk: "https://drive.google.com/file/d/1b3j194DdGdACK54XPUL-hWCU8ORXKP8C/view?usp=drive_link"
+    },
+    {
+      id: 4,
+      title: "Pipe Bloom",
+      category: "Android",
+      description: "A fully customizable habit tracking app.",
+      tech: ["Java", "XML","1000+ Levels","Achievements","Custome themes"],
+      features: ["Funny Game", "Display Progress","1000+ Levels","Achievements","Custome themes"],
+      image: "assets/Pipe Bloom.jpg",
+      github: "#",
+      live: "#",
+      apk: "https://drive.google.com/file/d/1b3j194DdGdACK54XPUL-https://drive.google.com/file/d/1hkH2cOhc8xlONCVbkovOJPRtAeFdxnN4/view?usp=drive_link/view?usp=drive_link"
     }
   ],
   experience: [

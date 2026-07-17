@@ -45,6 +45,8 @@ function populatePersonalInfo() {
     document.getElementById('hero-intro').textContent = personalInfo.intro;
     document.getElementById('profile-img').src = personalInfo.profileImage;
     document.getElementById('download-resume').href = personalInfo.resumeUrl;
+    document.getElementById('nav-resume').href = personalInfo.resumeUrl;
+    document.getElementById('mobile-nav-resume').href = personalInfo.resumeUrl;
 
     // Typewriter Effect
     new Typewriter('#typewriter', {
@@ -267,10 +269,17 @@ function setupContactForm() {
         const formData = new FormData(form);
         const action = form.getAttribute('action');
 
+        // Form data to JSON conversion for FormSubmit AJAX API
+        const formObject = {};
+        formData.forEach((value, key) => {
+            formObject[key] = value;
+        });
+        
         fetch(action, {
             method: 'POST',
-            body: formData,
+            body: JSON.stringify(formObject),
             headers: {
+                'Content-Type': 'application/json',
                 'Accept': 'application/json'
             }
         })
